@@ -10,7 +10,7 @@
     "mimetext": "^3.0.28"
   },
   "devDependencies": {
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "wrangler": "^4.176.2"
   }
 }
